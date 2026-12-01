@@ -1,0 +1,21 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/commons-net-3.3.jar",
+        "lib/gson-2.10.1.jar",
+        "lib/Java-WebSocket-1.5.7.jar",
+        "lib/javax.jar",
+        "lib/jna-platform-5.2.0.jar",
+        "lib/jsch-0.1.54.jar",
+        "lib/jSerialComm-2.7.0.jar",
+        "lib/log4j-1.2.17.jar",
+        "lib/logback.jar",
+        "lib/org.json.jar",
+        "lib/slf4j-api-2.0.7.jar",
+        "lib/sqlite-jdbc-3.8.10.1.jar"
+    ],
+    "java.configuration.updateBuildConfiguration": "automatic"
+}
